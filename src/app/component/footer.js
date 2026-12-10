@@ -1,7 +1,7 @@
 
 import Link from "next/link";
 import { HeartPulse, MapPin, Phone, Mail } from "lucide-react";
-
+import "./footer.css";
 export default function Footer() {
   return (
     <footer className="footer">

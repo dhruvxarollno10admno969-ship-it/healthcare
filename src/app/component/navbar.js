@@ -4,26 +4,34 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X, HeartPulse, Phone } from "lucide-react";
+import "./navbar.css";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const links = [
-    { name: "Home", href: "/" },
-    { name: "About", href: "/about" },
-    { name: "Services", href: "/services" },
-    { name : "Appointments", href: "/appointments" },
-    { name: "Departments", href: "/departments" },
-
-    { name: "Contact", href: "/contact" },
+    { name: "Home", href: "/#home" },
+    { name: "About", href: "/#about" },
+    { name: "Service", href: "/#service" },
+    { name: "Appointment", href: "/#appointment" },
+    { name: "Department", href: "/#department" },
+    { name: "Contact", href: "/#contact" },
   ];
 
   return (
     <header className="navbar">
       <div className="navbar-container">
-        <Link href="/" className="logo">
-          <span className="logo-icon"><HeartPulse size={25} /></span>
-          <span>Cardio<span className="logo-highlight">Care</span></span>
+        <Link
+          href="/#home"
+          className="logo"
+          onClick={() => setIsOpen(false)}
+        >
+          <span className="logo-icon">
+            <HeartPulse size={25} />
+          </span>
+          <span>
+            Cardio<span className="logo-highlight">Care</span>
+          </span>
         </Link>
 
         <nav className={`nav-links ${isOpen ? "nav-open" : ""}`}>
@@ -36,15 +44,16 @@ export default function Navbar() {
               {link.name}
             </Link>
           ))}
-          {/* <a href="tel:+911234567890" className="nav-mobile-call">
-            <Phone size={17} /> Call Us
-          </a> */}
         </nav>
 
-        <a href="Appointments" className="nav-call">
+        <Link
+          href="/#appointments"
+          className="nav-call"
+          onClick={() => setIsOpen(false)}
+        >
           <Phone size={17} />
           <span>Book Appointment</span>
-        </a>
+        </Link>
 
         <button
           className="menu-button"

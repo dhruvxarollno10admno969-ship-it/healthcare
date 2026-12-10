@@ -70,7 +70,7 @@ export default function Home() {
                 <ArrowRight size={19} />
               </Link>
 
-              <Link href="/services" className="hero-secondary-btn">
+              <Link href="/service" className="hero-secondary-btn">
                 Explore Services
               </Link>
             </div>
