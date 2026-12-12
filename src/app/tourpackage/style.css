@@ -1,0 +1,146 @@
+
+.tour-section {
+  width: 100%;
+  padding: 80px 7%;
+  background: #ffffff;
+}
+
+
+.tour-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.tour-heading h2 {
+  color: #ff735e;
+  font-size: clamp(32px, 4vw, 58px);
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+.tour-heading span {
+  display: block;
+  width: 260px;
+  height: 2px;
+  margin: auto;
+  background: #ff735e;
+}
+
+
+.tour-container {
+  max-width: 1320px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+
+.tour-card {
+  position: relative;
+  height: 550px;
+  overflow: hidden;
+  border-radius: 35px;
+  background: #eeeeee;
+}
+
+.tour-card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+
+.discount-badge {
+  position: absolute;
+  top: 30px;
+  left: 20px;
+  padding: 12px 25px;
+  border-radius: 90px;
+  background: #ffffff;
+  color: #1266ced5;
+  font-size: 17px;
+  font-weight: 500;
+  font-weight: bold;
+}
+
+
+.tour-card-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  min-height: 190px;
+  padding: 45px 25px 30px;
+  background: rgba(108, 42, 42, 0.421);
+  color: #ffffffed;
+  text-align: center;
+}
+
+.tour-card-overlay h3 {
+  margin-bottom: 18px;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+
+
+.tour-stars {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  color: #ffdf70;
+  font-size: 25px;
+}
+
+
+
+@media (max-width: 1000px) {
+  .tour-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tour-card {
+    height: 480px;
+  }
+
+  .tour-heading {
+    margin-bottom: 40px;
+  }
+
+  .tour-heading span {
+    width: 150px;
+  }
+
+  .tour-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .tour-card {
+    height: 460px;
+    border-radius: 25px;
+  }
+
+  .discount-badge {
+    top: 30px;
+    left: 20px;
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .tour-card-overlay {
+    min-height: 155px;
+    padding: 35px 15px 25px;
+  }
+
+  .tour-card-overlay h3 {
+    font-size: 21px;
+  }
+
+  .tour-stars {
+    font-size: 20px;
+    gap: 13px;
+  }
+}
